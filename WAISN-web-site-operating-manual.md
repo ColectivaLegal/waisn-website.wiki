@@ -54,7 +54,7 @@ WAISN also has an active Facebook site - facebook.com/WAimmigrantsolidaritynetwo
 We have been using Facebook as the main location to post meetings, events, some campaign information, and some news.
 The web site and Facebook site should be coordinated and integrated as much as possible. Generally, Facebook sites are places for getting out the most current information and happenings, while web sites are repositories for information that won’t change rapidly. But web sites should also spotlight the most important things that are going on.
 
-Two possible approaches:
+Possible approaches:
 
 •	Embed the n most recent Facebook posts on the web site (probably on the home page).
 
